@@ -1,0 +1,17 @@
+{
+  "name": "@job-radar/cv",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "mammoth": "^1.13.0",
+    "unpdf": "^2.2.3"
+  },
+  "devDependencies": {
+    "docx": "^9.16.2",
+    "pdf-lib": "^1.17.1"
+  }
+}

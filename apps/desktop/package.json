@@ -1,0 +1,31 @@
+{
+  "name": "@job-radar/desktop",
+  "productName": "Job Radar",
+  "version": "0.1.0",
+  "description": "Finds remote jobs, scores them against your CV with Claude, and remembers what you applied to.",
+  "private": true,
+  "main": "./out/main/index.js",
+  "scripts": {
+    "dev": "install-electron && electron-vite dev",
+    "build": "electron-vite build",
+    "start": "install-electron && electron-vite preview",
+    "e2e": "install-electron && electron-vite build && node e2e/smoke.mjs"
+  },
+  "dependencies": {
+    "@job-radar/core": "workspace:*",
+    "@job-radar/cv": "workspace:*",
+    "mammoth": "^1.13.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "unpdf": "^2.2.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "electron": "^45.8.2",
+    "electron-vite": "^6.0.0",
+    "vite": "^8.4.5"
+  }
+}

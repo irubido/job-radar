@@ -1,0 +1,32 @@
+{
+  "name": "job-radar",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Desktop app that finds remote jobs, scores them against your CV with Claude, and remembers what you applied to.",
+  "type": "module",
+  "packageManager": "pnpm@10.28.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "pnpm --filter @job-radar/desktop dev",
+    "build": "pnpm --filter @job-radar/desktop build",
+    "start": "pnpm --filter @job-radar/desktop start",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "pnpm --filter @job-radar/desktop e2e",
+    "typecheck": "tsc -p tsconfig.json && tsc -p apps/desktop/tsconfig.web.json",
+    "check": "pnpm typecheck && pnpm test"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild"
+    ]
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "playwright-core": "^1.66.1",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  }
+}

@@ -1,0 +1,27 @@
+node_modules/
+out/
+dist/
+release/
+*.log
+.DS_Store
+
+# Local app data and settings. Never commit them.
+.radar/
+data/
+settings.json
+jobs.json
+runs/
+exports/
+.env
+.env.*
+
+# CV files that you put in the folder to run the setup command. Never commit them.
+/cv.*
+/resume.*
+/CV.*
+/*.pdf
+/*.docx
+/*.tex
+
+# Local notes for Claude Code. Not part of the public repository.
+CLAUDE.md
